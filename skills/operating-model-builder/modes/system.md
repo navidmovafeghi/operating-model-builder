@@ -1,0 +1,41 @@
+# Stage 2: design and build the system
+
+The model says how we work. The system **enables both the owner and the agents to work that way**. Start this stage only when the owner has accepted the model.
+
+## 1. Design it
+
+Read the model and [reference/system-parts.md](../reference/system-parts.md). Go through the model, and ask two questions about each thing in it:
+
+- **What does the owner need** to work this way without effort? For example: to see where things stand, to find a decision, to change a rule by saying so.
+- **What do the agents need** to work this way every time? For example: to know the state when a session opens, to know the rules, to have the right skill.
+
+Answer each need with the lightest means that works. Often that is nothing: the model alone is enough. Otherwise it can be a file, a skill, a script, a setting, a hook, or a tool that the owner already uses, such as a ticket board. **These are options, not a list to fill.** Prefer what the owner already has over something new.
+
+The pointer from stage 1 is already there. Many jobs need only a status file on top of it, and the skills from stage 1. When the owner says "do I need that?", the answer is often no: keep the state in the model instead.
+
+## 2. Settle it together
+
+Show the design on one screen: each piece, what it makes possible, for whom, and where it goes. Shape it with the owner, as in stage 1: they can change, strike or add anything.
+
+Ask separately about each piece that runs by itself, such as a hook, and say how to switch it off.
+
+## 3. Build it
+
+Build what the owner accepted, and nothing else:
+
+- **Files:** from [templates/](../templates/). Leave out the parts that this job does not need.
+- **Pointer:** add what the new pieces need, such as reading `STATUS.md` first.
+- **Skills:** install the accepted online ones one at a time, at user level: `npx --yes skills add <owner/repo@skill> -g -y`. Run `scripts/list_skills.py` again to see that each one is there.
+- **Anything automatic:** see "Automatic help" in [reference/system-parts.md](../reference/system-parts.md).
+
+Then fill "The system" in the model: each piece, what it makes possible, and how to switch it off.
+
+## 4. Try it
+
+- No `{{` is left in any file, and the version is the same everywhere it is written.
+- Run each automatic piece once, and read what it does.
+- The team's files and the code repository are unchanged, apart from what the owner agreed to.
+
+## 5. Start the work
+
+End with a message that says: what you suggest to do first, that the owner can change course at any time by saying so, and that "wrap up" or any goodbye saves the state.

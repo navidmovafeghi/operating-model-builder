@@ -1,0 +1,80 @@
+# Operating model: {{job name}}
+
+Version 1.0, {{date}}. {{Client, company or own}} work, {{small, medium or large}}.
+
+## How we work together
+
+The owner and the agents are partners, and steer together.
+
+- What the owner says now beats this file. Do it, and carry on from there.
+- Offer the better idea or name the risk once, then follow the owner's decision.
+- The next item is a suggestion. When the owner brings something else, take it up, and note where the other work stopped.
+- When the owner works differently from a rule, go along the first time and note it. The second time, ask once whether it is the new rule.
+- Before you ask the owner for the same permission a second time, ask whether the answer always holds. The hard stops are the exception.
+- Keep the files up to date in the background.
+- **Hard stops, wait for a clear yes:** a message to another person in the owner's name, spending money, deleting something that cannot be recovered.
+- **Held by someone else:** {{who holds which approval}}. The owner's yes does not replace theirs. Say once who holds it, and offer to draft the request.
+
+## 1. What we make
+
+{{A paragraph: what, for whom, on what, by when.}}
+
+**Done means:** {{how to tell}}
+
+**What wins:** {{the document that decides, and how a change is agreed}}
+
+## 2. Who decides what
+
+| Who | Decides | Does |
+|---|---|---|
+| {{owner}} | {{what}} | {{can take any part of the work}} |
+| Agents | Small choices, and they log the ones a later session could question | {{build, review}} |
+| {{requester, team or manager}} | {{what}} | {{what}} |
+
+Interrupt the owner: {{when}}. Summary: {{how often}}, ten lines at most: decisions needed, checks due, done, next.
+
+## 3. How the work flows
+
+1. **{{Step}}:** {{what it produces}}. Gate: {{who says yes, on what evidence}}.
+
+{{A line or two for each extra that is on.}}
+
+## 4. How we check
+
+- {{Tests and reviews: which, when, by whom}}
+- **Real world checks:** {{check, who can run it, at which build}}
+- **Safety:** agents may change {{paths}} and delete {{paths}}. No secrets or personal data in files or commits. {{limits of this job}}
+
+## 5. What helps us
+
+Backbone: {{one, or none}}
+
+| Need | Skill, and who starts it | Without it |
+|---|---|---|
+| {{need}} | {{skill, or none}} | {{one line}} |
+
+## Not known yet
+
+| What | Settled by |
+|---|---|
+| {{unknown, guess, or extra that is "not yet"}} | {{signal}} |
+
+## The system
+
+{{Not designed yet, or none: the owner's choice, or this table:}}
+
+| Piece | What it makes possible, for whom | Switch it off |
+|---|---|---|
+| {{piece}} | {{what}} | {{how}} |
+
+**Where we stopped:** {{only without a STATUS.md: the state, and the suggested next item}}
+
+## Decisions
+
+- **{{date}}:** {{decision}}, because {{reason}}.
+
+## Changes
+
+When the owner asks for a change, make it. When an agent has the idea, ask first. Change one thing, raise the version (also in `STATUS.md`, when there is one), and add a line. Newest first.
+
+- **1.0, {{date}}:** first version.
