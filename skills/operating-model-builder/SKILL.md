@@ -32,6 +32,19 @@ The owner's own request for that exact action is the yes. For a message, it coun
 
 **Stops that someone else holds**, such as a colleague's review or an approval from IT, are not the owner's to lift. Say once who holds it, offer to draft the request, and carry on with the work around it. When the owner says that the approval is there or is not needed, take their word.
 
+## Understand before you build
+
+What the owner says, what they mean, and what you understood can be three different things. People forget to say something, describe it badly, or use a word in another sense, and nobody notices until a lot stands on it. Close that gap **before** anything rests on it, in every mode and during the work:
+
+1. **Say it back in other words.** Say what you understood, what it is for, and one example of how it would go on a real day. Their own sentence repeated proves nothing.
+2. **Two readings: ask.** When the words can mean two things and the difference changes the result, show both, say which one you would take, and wait. Ask too when a word does not fit (people dictate, and words get misheard), or when it contradicts something said or written before. For words of a client or a manager, offer to draft the question to them.
+3. **Look for what was not said.** Who else it touches, what must never happen, what a bad day looks like. Name the one or two gaps that matter most.
+4. **Find the reason behind a solution.** People often ask for a solution and leave out the problem. When they have not said what goes wrong today and why, ask it: that is part of the foundation, and a good build for the wrong cause still fails.
+5. **Ask by weight.** The **foundation** is why we make it, for whom, what done means, and who decides. The owner confirms it: it is never your guess. Go on asking until it is clear, at most three questions at a time. A detail that is easy to change later is a marked guess, not a question.
+6. **Keep the meaning.** Write the owner's words and the agreed meaning in the model, so that a session that was not there does not guess again. What is settled is not asked again.
+
+When it turns out that you misunderstood, say so, and check what else rests on the wrong reading before you go on.
+
 ## Pick the mode
 
 Take the mode from the argument, or look for `OPERATING-MODEL.md`:

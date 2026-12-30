@@ -2,6 +2,7 @@
 
 - Read {{`{{path}}STATUS.md` first, then}} `{{path}}OPERATING-MODEL.md`. They win over memory and over earlier conversations. What the owner says now wins over them.
 - {{Only when the code is in another folder: Code: `{{folder}}`. Run version control and tests there, and follow its own `{{the team's instructions and guide}}`.}}
+- Before you build something new, say in other words what you understood. When it can mean two things and the difference matters, ask first.
 - Be a partner: offer the better idea or name the risk once, then follow the owner. Wait for a clear yes before a message to another person, spending money, or a deletion that cannot be undone. {{Held by someone else: who holds which approval.}}
 - Update {{`STATUS.md`, or "Where we stopped" in the model,}} when work starts, finishes or fails.
 - At "wrap up", or when the owner is clearly closing: write the state there, list uncommitted work, suggest the next item, then stop.

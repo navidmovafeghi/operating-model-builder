@@ -7,6 +7,19 @@ A skill for AI coding agents that sets up how you and the agent work together on
 
 After that, both change with the work. The agent is a partner: it offers ideas and names risks once, and you stay in charge.
 
+## It checks that it understood you
+
+You say one thing, the agent understands another, and everything after that is built on the wrong base. The skill closes that gap before anything rests on it. The agent:
+
+- says back what it understood in its own words, with an example from a real day
+- asks when your words can mean two things, and shows you both
+- names what you may have forgotten to say, and asks what a request is for
+- never guesses the foundation: why you make it, for whom, what done means, and who decides
+- writes down your words with the meaning you agreed on, so that later sessions do not guess again
+- starts with a small first piece that you can look at, before it builds the rest
+
+It asks at most three questions at a time, and it does not ask again about what is settled. Small details stay guesses, marked as guesses.
+
 ## Any size of job
 
 The skill sizes the job first, and then uses only what that size needs:

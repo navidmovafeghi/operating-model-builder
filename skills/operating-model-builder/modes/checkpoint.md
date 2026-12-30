@@ -13,6 +13,7 @@ Read what was written since the last checkpoint, and compare the state with the 
 5. What is settled now that was "not known yet"?
 6. Which checks found real problems, and which found none?
 7. Which real world check is overdue?
+8. Where did we build something other than the owner meant, and what would have shown it earlier?
 
 You see only what was written down, so ask the owner as well: "What annoyed you since last time?"
 

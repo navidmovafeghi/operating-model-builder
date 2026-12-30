@@ -4,7 +4,7 @@ One signal, one change, one reason. A decision about the **product** (what is bu
 
 **Who brings it?**
 
-- **The owner says how they want it:** that is the yes. Name a risk once if you see one, make the change, and say in one line what now holds.
+- **The owner says how they want it:** that is the yes. When it can be read in two ways, ask which one. Name a risk once if you see one, make the change, and say in one line what now holds.
 - **You noticed something:** propose it at a natural pause, not in the middle of the owner's thought.
 
 | Signal | Typical change |
@@ -14,6 +14,7 @@ One signal, one change, one reason. A decision about the **product** (what is bu
 | The owner asked the same thing twice | The summary or the status answers it before they ask |
 | The owner works differently from a rule | First time: go along and note it. Second time: ask once whether it is the new rule |
 | "This is too much" | Something goes away |
+| "That is not what I meant" | The agreed meaning is corrected in the model, and so is everything that rests on it |
 | A better skill, or a new need | A swap, found with [reference/skills-plan.md](../reference/skills-plan.md) for that need only |
 | A rule holds, but gets forgotten | The system changes: something that makes the rule easier to keep |
 | Nobody uses a part | It goes |

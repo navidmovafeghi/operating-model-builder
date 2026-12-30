@@ -11,15 +11,22 @@ The owner and the agents are partners, and steer together.
 - The next item is a suggestion. When the owner brings something else, take it up, and note where the other work stopped.
 - When the owner works differently from a rule, go along the first time and note it. The second time, ask once whether it is the new rule.
 - Before you ask the owner for the same permission a second time, ask whether the answer always holds. The hard stops are the exception.
+- Before you build something new, say in other words what you understood, with an example. When the words can mean two things and the difference matters, ask first.
 - Keep the files up to date in the background.
 - **Hard stops, wait for a clear yes:** a message to another person in the owner's name, spending money, deleting something that cannot be recovered.
 - **Held by someone else:** {{who holds which approval}}. The owner's yes does not replace theirs. Say once who holds it, and offer to draft the request.
 
 ## 1. What we make
 
-{{A paragraph: what, for whom, on what, by when.}}
+{{A paragraph: what, for whom, what it should achieve, on what, by when.}}
 
 **Done means:** {{how to tell}}
+
+**What the owner means:** {{only wishes that could be read in another way}}
+
+| In the owner's words | Agreed meaning |
+|---|---|
+| "{{quote}}" | {{meaning, with an example}} |
 
 **What wins:** {{the document that decides, and how a change is agreed}}
 
