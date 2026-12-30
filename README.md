@@ -5,7 +5,22 @@ A skill for AI coding agents that sets up how you and the agent work together on
 1. **The operating model** is how you work: what you make, who decides what, how the work flows, how you check it, and what helps you. You shape it together, from a one screen sketch.
 2. **The operating system** is what enables both of you to work that way, such as files and skills. You design it together, and the agent builds it.
 
-After that, both change with the work. The agent is a partner: it offers ideas and names risks once, and you stay in charge. A tiny job gets a short way: a few lines, one yes, and start.
+After that, both change with the work. The agent is a partner: it offers ideas and names risks once, and you stay in charge.
+
+## Any size of job
+
+The skill sizes the job first, and then uses only what that size needs:
+
+| Size | Roughly | What you get |
+|---|---|---|
+| Tiny | An evening, or a demo | A few lines, one yes, and start |
+| Small | Up to about a week | A short model, a few skills, one review |
+| Medium | Several weeks, or a signed agreement | A yes at each step, and a reviewer that did not build |
+| Large | Several tracks at once, or a failure that does serious harm | Stricter checks, and a rule for changing the agreement |
+
+Risk counts more than the amount of code: a small job that takes payments stays small, with stronger checks. When a job grows, you add the missing parts. Work that never ends, such as an area you look after in a company, gets one model, and each request is sized by itself.
+
+It is made for one owner who works with agents. In a programme with many teams, use it for your own part.
 
 ## Install
 
