@@ -4,22 +4,22 @@ A checkpoint is an **offer**. The state says when the next one is due, if the ow
 
 ## 1. Look
 
-Read what was written since the last checkpoint, and compare the state with the repository. Answer from the evidence. These questions often find something: skip the ones that do not fit this job, and add your own. "Nothing" is a good answer when it is true.
+Read what was written since the last checkpoint, and what the owner said in that time: for Claude Code, [scripts/past_sessions.py](../scripts/past_sessions.py) with `--since <day>` prints it. Compare the state with the repository. Answer from the evidence. These questions often find something: skip the ones that do not fit this job, and add your own. "Nothing" is a good answer when it is true.
 
 1. Did the last changes help, and which try has ended?
 2. What failed, or nearly failed?
 3. What did the owner ask more than once, or do differently from the model?
-4. Which rule, file, skill or automatic piece did nobody use, and which check never found anything?
+4. Which rule, file, skill or automatic piece did nobody use, which document is no longer true, and which check never found anything?
 5. What is settled now that was "not known yet"?
-6. Knowing what we know today, how would we set this job up?
-7. Which real world check is overdue?
-8. Where did we build something other than the owner meant, and what would have shown it earlier?
+6. Which real world check is overdue?
+7. Where did we build something other than the owner meant, and what would have shown it earlier?
+8. What does the agent tool's memory hold about this job that the model lacks, or says differently?
 
 You see only what was written down, so ask the owner as well: "What annoyed you since last time?"
 
 ## 2. Talk
 
-On one screen: what matters, then **at most three** suggestions, the most useful first. Look for something to remove before something to add. Take each one the owner picks through [change.md](change.md).
+On one screen: what matters, then **at most three** suggestions, the most useful first. Look for something to remove before something to add. Take each one the owner picks through [change.md](change.md). When there is more to fix than three suggestions can hold, or the same thing came up at the last checkpoint too, suggest a [sweep](sweep.md).
 
 ## 3. Keep the lessons
 

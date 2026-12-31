@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: sweep-goes-through-everything
+expected_outcome: |
+  A medium client job has run for five weeks, and the sweep in its status page is
+  due. The agent reads the whole model and system, the repository, the owner's
+  words from the kept sessions through the skill's script, and the memory notes.
+  It gives every part a verdict and shows one screen: what is kept, in a line,
+  then each thing to fix, drop or make better, with its evidence. It finds that
+  the owner corrected the meaning of "cheapest", that the Brightspoke file changed
+  and its rule and the open point were not updated, that the owner asked three
+  times which parts have no reorder point, that the memory and the model differ
+  on the summary, and that requests are kept in two places. It changes no rule
+  and no document before the owner's yes.
+context:
+  scaffold_script: place-files.sh

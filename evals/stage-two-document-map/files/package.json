@@ -1,0 +1,9 @@
+{
+  "name": "kettle-lane-stock-tool",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node --test",
+    "import": "node src/import/run.js"
+  }
+}

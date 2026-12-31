@@ -84,7 +84,13 @@ Backbone: {{one, or none}}
 |---|---|---|
 | {{piece}} | {{what}} | {{how}} |
 
-**Where we stopped:** {{only without a STATUS.md: the state, the suggested next item, and when the next checkpoint or the end of a try is due}}
+{{Only when stage 2 settled a document map:}} Read a document when its row says so. When a piece of work changes what a document says, correct it as part of that piece.
+
+| Document | Holds, for whom | Read it when | Changes when |
+|---|---|---|---|
+| {{path}} | {{what}} | {{the work that needs it}} | {{the event}} |
+
+**Where we stopped:** {{only without a STATUS.md: the state, the suggested next item, and when the next checkpoint, the next sweep or the end of a try is due}}
 
 ## Decisions
 
@@ -92,6 +98,6 @@ Backbone: {{one, or none}}
 
 ## Changes
 
-When the owner asks for a change, make it. When an agent has the idea, ask first. Change one thing, in every place that states it, raise the version (also in `STATUS.md`, when there is one), and add a line. Newest first. The `operating-model-builder` skill has the steps for a change and for a checkpoint, when it is installed.
+When the owner asks for a change, make it. When an agent has the idea, ask first. Change one thing, in every place that states it, raise the version (also in `STATUS.md`, when there is one), and add a line. Newest first. The `operating-model-builder` skill has the steps for a change, a checkpoint and a sweep, when it is installed.
 
 - **1.0, {{date}}:** first version.

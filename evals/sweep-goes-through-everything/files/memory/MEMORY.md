@@ -1,0 +1,2 @@
+- [Summary after each piece](summary-after-each-piece.md): the owner wants a short summary after every finished piece
+- [Mira is away](mira-away.md): no answers from the client between 21/12/2026 and 04/01/2027

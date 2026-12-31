@@ -75,7 +75,7 @@ Backbone: none
 | Piece | What it makes possible, for whom | Switch it off |
 |---|---|---|
 | `STATUS.md` | A new session knows where the work stands | Delete the file, and keep the state in this file |
-| The pointer in `CLAUDE.md` | Every session finds this file | Remove the section "How this job runs" |
+| The pointer in `CLAUDE.md` | Every session opens with this file and the status page | Remove the section "How this job runs" |
 
 ## Decisions
 

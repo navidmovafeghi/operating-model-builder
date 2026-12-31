@@ -12,7 +12,7 @@ After that, both change with the work. The agent is a partner: it offers ideas a
 Three things go wrong when you hand a job to an agent:
 
 - **It builds on its first reading of your words.** You notice when a lot already stands on it.
-- **Each new session starts from nothing.** What you agreed yesterday is in a conversation that is gone.
+- **What you agreed is not written down in one place.** A new session does not have yesterday's conversation. It has what the agent saved to its memory: notes that it chose to keep, not an agreement that you shaped together.
 - **A fixed process starts to manage you.** It asks for approvals that you do not care about, and reminds you of duties.
 
 The skill answers them in that order. The agent shows that it understood you before it builds. The agreement lives in one short file that every session reads. And that file is yours: you change it by saying so.
@@ -57,7 +57,7 @@ npx skills add navidmovafeghi/operating-model-builder -g
 | Update | `npx skills update operating-model-builder -g` |
 | Remove | `npx skills remove operating-model-builder -g` |
 
-It is written for Claude Code. Node is needed only for the `npx` commands and for the online skill search. Python 3 is needed only for the two optional scripts.
+It is written for Claude Code. Node is needed only for the `npx` commands and for the online skill search. Python 3 is needed only for the three optional scripts.
 
 ## Use
 
@@ -69,6 +69,7 @@ Say what you want, such as "set up how we work on this project", or type `/opera
 | `adopt` | A job that is already under way |
 | `change` | Something should work differently |
 | `checkpoint` | A look back at the end of a step or a week |
+| `sweep` | A planned stop to go through the whole model and system |
 
 While the job runs, plain words are enough:
 
@@ -93,16 +94,17 @@ During the set up, "just start" skips the questions: the agent names the one gue
 5. It proposes one set of skills for the job. No skills at all is a good answer.
 6. After your yes, it writes `OPERATING-MODEL.md`, and a few lines in the instructions file that point to it.
 
-**Stage 2: the system.** This stage is optional. For each thing in the model, the agent asks what you need to work that way without effort, and what the agents need to do so every time. Often the answer is nothing. Otherwise it can be a status page, a request log, a skill or a hook. You accept each piece that runs by itself separately, and each one has a way to switch it off.
+**Stage 2: the system.** This stage is optional. For each thing in the model, the agent asks what you need to work that way without effort, and what the agents need to do so every time. Often the answer is nothing. Otherwise it can be a status page, a request log, a skill or a hook. It also settles which documents about the work the job keeps: a short map that says what each one holds, when a session reads it, and which event changes it. Each thing goes where your agent tool already loads it, such as an instructions file inside a folder, before the agent makes a way of its own. You accept each piece that runs by itself separately, and each one has a way to switch it off.
 
 **Then the work starts,** with a small first piece that you can see or try, before the rest is built on it.
 
 **While the job runs:**
 
 - **A change** is one signal, one change, one reason. When you say how you want it, that is the yes. When the agent has the idea, it shows the old text, the new text and the reason, and waits. When nobody can know whether an idea works, it becomes a try with an end date, and from that date the agent asks once: keep it, adjust it or drop it?
-- **A checkpoint** is an offer at the end of a step or a week. The agent compares the state with the repository, and brings at most three suggestions, looking for something to remove before something to add. You can take it, shorten it, move it or skip it.
+- **A checkpoint** is an offer at the end of a step or a week. The agent compares the state with the repository, reads what you said since the last one, and brings at most three suggestions, looking for something to remove before something to add. You can take it, shorten it, move it or skip it.
+- **A sweep** is a planned stop: at each milestone, and at least every 30 days in a job that runs that long. A checkpoint asks what happened since the last one. A sweep asks whether everything you have is still right. The agent reads the whole model, each piece of the system and each document, the history of the repository, what you said in the sessions since the last sweep, and what its memory holds about the job. Every part gets a verdict with its evidence: keep, fix, drop or better. You see one screen, and say yes, no or later to each. No new piece of work starts during it.
 
-**A job that is already under way** goes through the same two stages, but the sketch comes from how the job really runs today. Where a written rule and the practice differ, the agent takes the practice, and shows you the findings that matter most: two places that say different things, a statement that is no longer true, or work that exists only in a conversation. It deletes nothing. An old document moves or retires only after your yes for that document.
+**A job that is already under way** goes through the same two stages, but the sketch comes from how the job really runs today. The agent also reads what you said in the earlier sessions of that folder, which shows what you asked for twice, corrected or stopped. Where a written rule and the practice differ, the agent takes the practice, and shows you the findings that matter most: two places that say different things, a statement that is no longer true, or work that exists only in a conversation. It deletes nothing. An old document moves or retires only after your yes for that document.
 
 ## It checks that it understood you
 
@@ -173,7 +175,7 @@ One file, kept under about 150 lines or 2,000 words, and a little more in a larg
 | 4. How we check | Tests, reviews, checks in the real world, and safety |
 | 5. What helps us | Each need, the skill for it, and how the work runs without that skill |
 | Not known yet | Each open point, the reading that holds until then, and what will settle it |
-| The system | Each piece, what it makes possible, and how to switch it off |
+| The system | Each piece, what it makes possible, and how to switch it off, and the map of the documents that the job keeps |
 | Decisions and Changes | Dated, each with its reason. The rest of the file holds only the present |
 
 The sections are a default. The agent leaves out what your job does not need, and adds what it does. Every need has a way to run without a skill, so the model works with no skills at all.
@@ -185,8 +187,8 @@ Nothing is written, installed or automated before your yes. After that, the agen
 | What | Where | When |
 |---|---|---|
 | `OPERATING-MODEL.md` | The job's folder | Always: it is the model |
-| A few lines that point to the model | The instructions file, such as `CLAUDE.md`, or a private one when that file belongs to a team | Always |
-| `STATUS.md`, a request log, skills, a hook | The job's folder and its settings | Only the pieces you accept in the second stage |
+| A few lines that point to the model, and in Claude Code load it and the status page | The instructions file, such as `CLAUDE.md`, or a private one when that file belongs to a team | Always |
+| `STATUS.md`, a request log, documents about the work, skills, a hook | The job's folder and its settings | Only the pieces you accept in the second stage |
 | General lessons, with no names in them | `~/.operating-model/lessons.md` | After a checkpoint, when you say yes |
 
 In a company, the files stay out of the shared repository.
@@ -203,7 +205,8 @@ The agent plans by need, such as a review or a release, not by skill name. It se
 - **Real personal data about other people stays unopened.** What an agent reads goes to the company that runs the AI model. The agent works with invented records, and gives you a script to run on the real ones.
 - **Search words for online skills go to an outside service.** The agent uses general words, with no name of a client, a company, a product or a person.
 - **Lessons for other jobs are written in general words,** with no names, and only after your yes.
-- **The two scripts make no network calls.** `list_skills.py` only reads, and `job_hook.py` reads the status page and keeps one small note in the temporary folder.
+- **Earlier sessions are read on your computer.** To adopt a job, and at a checkpoint or a sweep, the agent reads what you said in that folder's earlier sessions, from the files that Claude Code keeps for about 30 days. A script prints your own messages and, when the agent asks for it, the end of its replies: tool output, and with it the content of your files, is left out. What the agent reads goes to the AI model, as the sessions themselves did.
+- **The three scripts make no network calls.** `list_skills.py` and `past_sessions.py` only read, and `job_hook.py` reads the status page and keeps one small note in the temporary folder.
 
 ## Several sessions at once
 
@@ -215,32 +218,33 @@ Many jobs have none. The agent offers a piece only when it clearly saves effort 
 
 | Piece | What it makes possible |
 |---|---|
-| Status on open | Nobody has to ask "where are we?", also after the conversation is compacted |
 | Change notice | A session that is already open hears that the model changed |
 | Stop guard | Claude Code asks you before commands that reach other people, such as a push |
 
 Automatic help informs. It does not block you, and it does not remind you of duties.
+
+In Claude Code the model and the status page need none of this: two import lines in the instructions file load them when a session opens. When that file is the project's own `CLAUDE.md`, they load again after the conversation is compacted.
 
 ## What is in this repository
 
 ```
 skills/operating-model-builder/
   SKILL.md      the partner rules, the checks on understanding, and the mode table
-  modes/        one file for each mode: model, system, adopt, change, checkpoint
+  modes/        one file for each mode: model, system, adopt, change, checkpoint, sweep
   reference/    read only when needed: the parts of the model and of the system,
                 kinds of work, the skills plan, several sessions, first lessons
   templates/    the model, the status page, the request log, the pointer
-  scripts/      list_skills.py and job_hook.py, both optional
-evals/          five test jobs, not installed with the skill
+  scripts/      list_skills.py, past_sessions.py and job_hook.py, all optional
+evals/          seven test jobs, not installed with the skill
 ```
 
 An agent loads `SKILL.md`, then the mode, then only the references that the job needs. A tiny job reads two files before its first reply.
 
 ## Tests
 
-[evals/](evals/) holds five jobs to try the skill on after a change: a tiny job, a vague ticket from a manager, a brief and an agreement that disagree, an owner who says "just start", and a later session that asks where the work stands. Each has the owner's words, the files the job already has, and what a good result looks like. Run one by hand, or all of them with `claude plugin eval`: see [evals/README.md](evals/README.md).
+[evals/](evals/) holds seven jobs to try the skill on after a change: a tiny job, a vague ticket from a manager, a brief and an agreement that disagree, an owner who says "just start", the design of the second stage with its document map, a later session that asks where the work stands, and a sweep after five weeks. Each has the owner's words, the files the job already has, and what a good result looks like. Run one by hand, or all of them with `claude plugin eval`: see [evals/README.md](evals/README.md).
 
-The second stage, adopting a job and changing a model have no test case yet.
+Building the second stage, adopting a job and changing a model have no test case yet.
 
 ## Licence
 

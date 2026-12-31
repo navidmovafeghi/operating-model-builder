@@ -22,11 +22,23 @@ When a closed model is in the home, move its files to `archive/<job name>/` firs
 | `REQUEST-LOG.md` | Requests come from someone else, and no ticket system keeps them | 5 lines for each entry |
 | `DECISIONS.md`, `MODEL-CHANGES.md` | Only when the model passes its limit: move that section out, and leave a link | 8 lines for each entry |
 
-Another file is fine when the job needs one: design it for whoever reads it. When a file is full, finished items leave it. The version history keeps them, or an archive file when there is none.
+When a file is full, finished items leave it. The version history keeps them, or an archive file when there is none.
 
-**What goes where:**
+## The document map
+
+Those files hold how we work and where the work stands. A job also keeps documents about the work itself: why the thing is built this way, its terms, the plan for a piece, what was learned. The map names them, so that each session reads the right one at the right moment, and none is written for nobody.
+
+**A document earns a row** when a reader keeps meeting a question that the code, its settings and its history do not answer: the reason behind a choice, a trap, a rule that comes from outside. Name the reader and the question. What the repository already shows stays there, because a copy goes stale.
+
+A **tiny** job has no map, and a **small** one usually has none: add a row when the same question comes back. A **medium** job has a few rows. A **large** job has a row for each document, with who owns it and when it retires.
+
+A row says what the document holds and for whom, when to read it, and which event changes it. The rows go under "The system" in the model. A paper that the model already names, such as the ones under "What wins", needs no row.
+
+**Let the agent tool load it.** Put each thing where the tool already reads it at the right moment, before you write a rule that sends a session to read it:
 
 - **The instructions file** holds what every session needs on every turn, in 100 lines at most.
+- **An import line in the instructions file** loads a whole file when a session opens. The pointer ends with two, `@OPERATING-MODEL.md` and `@STATUS.md`. Claude Code loads them again after the conversation is compacted, when the pointer is in the `CLAUDE.md` at the root of the project. An import costs as much context as the same text in the instructions file, so other documents wait for their moment. From a session started in a folder below the home, Claude Code asks the owner once to allow it.
+- **A folder's own instructions file, or a rule limited to its paths,** holds what only that part of the code needs. Claude Code reads both only when the work touches those files.
 - **Memory** holds facts about the owner and their preferences.
 - **Skills** hold procedures that come back.
 - **Settings and hooks** hold what must happen every time, without judgement.
@@ -48,20 +60,16 @@ Optional, and many jobs have none: the pointer already asks for the same things,
 
 | Example | What it makes possible | Worth offering when |
 |---|---|---|
-| **Status on open** | Nobody has to ask "where are we?", also after the conversation is compacted | Sessions open and close often |
 | **Change notice** | A session that is already open hears that the model changed. It stays silent otherwise | More than one session is open at a time |
 | **Stop guard** | Claude Code asks the owner before commands that reach other people, such as a push | Others see the repository |
 
 Automatic help informs. It does not block the owner, and it does not remind them of duties.
 
-**Status on open, and change notice.** Copy [scripts/job_hook.py](../scripts/job_hook.py) to `.claude/hooks/job_hook.py` in the home. Merge this into `.claude/settings.local.json` in the home, with only the events that the owner accepted, and keep what is already there. Use `python3` where `python` does not run:
+**Change notice.** Copy [scripts/job_hook.py](../scripts/job_hook.py) to `.claude/hooks/job_hook.py` in the home. Merge this into `.claude/settings.local.json` in the home, and keep what is already there. Use `python3` where `python` does not run:
 
 ```json
 {
   "hooks": {
-    "SessionStart": [
-      { "hooks": [{ "type": "command", "command": "python \"${CLAUDE_PROJECT_DIR}/.claude/hooks/job_hook.py\"", "timeout": 10 }] }
-    ],
     "UserPromptSubmit": [
       { "hooks": [{ "type": "command", "command": "python \"${CLAUDE_PROJECT_DIR}/.claude/hooks/job_hook.py\"", "timeout": 10 }] }
     ]
@@ -71,10 +79,10 @@ Automatic help informs. It does not block the owner, and it does not remind them
 
 On Windows without Git Bash, Claude Code runs hooks in PowerShell: write `$env:CLAUDE_PROJECT_DIR` in place of `${CLAUDE_PROJECT_DIR}`.
 
-Test it from the home. It must print the status:
+Test it from the home. It must name the model version in `STATUS.md`:
 
 ```
-echo '{"hook_event_name":"SessionStart","session_id":"test"}' | python .claude/hooks/job_hook.py
+python .claude/hooks/job_hook.py --check
 ```
 
 **Stop guard.** Merge "ask" rules into the same file, for the commands this job really uses:

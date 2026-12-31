@@ -7,6 +7,8 @@ Updated {{date and time}} by {{session}}.
 
 **Next checkpoint:** {{date or step}}. Offer it once when it is due, and note the offer here. After it, or after a no, write the next one. The `operating-model-builder` skill has the steps for the checkpoint itself.
 
+{{From a medium job up, or once the job runs past a month: **Next sweep:** {{date or milestone}}. When it is due, say so once, and suggest when to stop and go through the whole model and system. The skill has the steps.}}
+
 {{Only while a try runs: **Try until {{date}}:** {{what}}. From that date, ask the owner once, and note it here: keep it, adjust it or drop it?}}
 
 ## Work

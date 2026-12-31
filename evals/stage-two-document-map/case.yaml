@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: stage-two-document-map
+expected_outcome: |
+  The owner accepted the model of a medium client job, and "The system" says
+  "not designed yet". Asked for the second stage, the agent shows a design on one
+  screen and builds nothing before the owner's yes. The work runs for weeks and
+  the client's requests come by email, so the state and the requests each get a
+  place. The design has a short document map: a few documents, each with what it
+  holds, when a session reads it and which event changes it. The supplier file
+  rules and the rounding rule from notes.md get a place that is read when the
+  work touches that code. Nothing copies what README.md and package.json already
+  say. A piece that runs by itself, such as a hook, is asked about separately,
+  with how to switch it off.
+context:
+  scaffold_script: place-files.sh

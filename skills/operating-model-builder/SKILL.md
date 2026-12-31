@@ -1,7 +1,7 @@
 ---
 name: operating-model-builder
-description: Use to set up how an owner and their agents work together on a job, to bring order to a job already under way, to change the way of working, or to hold a checkpoint. Also use when a job has an OPERATING-MODEL.md and one of its rules failed or was ignored. Builds the operating model with the owner, then the system that enables it, such as files and skills. For client work, company work or an own project.
-argument-hint: "[start | adopt | change | checkpoint]"
+description: Use to set up how an owner and their agents work together on a job, to bring order to a job already under way, to change the way of working, to hold a checkpoint, or to stop and sweep through all of it. Also use when a job has an OPERATING-MODEL.md and one of its rules failed or was ignored. Builds the operating model with the owner, then the system that enables it, such as files and skills. For client work, company work or an own project.
+argument-hint: "[start | adopt | change | checkpoint | sweep]"
 license: MIT
 ---
 
@@ -69,8 +69,9 @@ Take the mode from the argument, or look for `OPERATING-MODEL.md`, in the folder
 | **adopt** | No model, and the work of this job is already under way | [modes/adopt.md](modes/adopt.md) |
 | **change** | A model exists, and something happened that it should answer | [modes/change.md](modes/change.md) |
 | **checkpoint** | A model exists, and a step, a milestone or a week has ended | [modes/checkpoint.md](modes/checkpoint.md) |
+| **sweep** | A model exists, and the sweep in the state is due or the owner asks for one: stop, and go through the whole model and system | [modes/sweep.md](modes/sweep.md) |
 
-When "The system" in the model says "not designed yet", offer stage 2 once, and note the offer there. A new ticket inside an area that already has a model needs no mode: it is work, and it goes into the state.
+When "The system" in the model says "not designed yet", offer stage 2 once, and note the offer there. When the owner takes it up, follow [modes/system.md](modes/system.md). A new ticket inside an area that already has a model needs no mode: it is work, and it goes into the state.
 
 ## Rules in every mode
 
