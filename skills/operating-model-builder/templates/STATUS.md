@@ -5,13 +5,15 @@ Updated {{date and time}} by {{session}}.
 
 **Suggested next:** {{one item}}
 
-**Checkpoint offered at:** {{date or step}}
+**Next checkpoint:** {{date or step}}. Offer it once when it is due, and note the offer here. After it, or after a no, write the next one. The `operating-model-builder` skill has the steps for the checkpoint itself.
+
+{{Only while a try runs: **Try until {{date}}:** {{what}}. From that date, ask the owner once, and note it here: keep it, adjust it or drop it?}}
 
 ## Work
 
 {{With several sessions at once: one block for each session in place of this table, see reference/several-sessions.md in the skill.}}
 
-States: not started, running (a session is at work now), paused, blocked, failed, done.
+States: not started, running (a session is at work now), paused, blocked, failed, done (it passed its check or gate in the model).
 
 | What | State | Evidence | Updated |
 |---|---|---|---|

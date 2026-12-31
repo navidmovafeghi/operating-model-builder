@@ -53,7 +53,7 @@ A **gate** is a point where someone says yes before the work goes on. A gate tha
 - Each agent knows which paths it may change, and which it may delete.
 - Agents start other agents only when their brief says so.
 - Secrets and personal data stay out of files, logs, commits and briefs.
-- **Agents do not open real personal data.** What an agent reads goes to the company that runs the model. Work with invented records, and give the owner a script to run on the real ones. When the owner wants it otherwise, first ask whether the agreement, the company or the law allows it.
+- **Agents do not open real personal data about other people.** What an agent reads goes to the company that runs the AI model. Work with invented records, and give the owner a script to run on the real ones. When the owner wants it otherwise, first ask whether the agreement, the company or the law allows it.
 - **When someone's personal story is the work itself,** such as an interview or a biography, the person it is about agrees first, through the owner: that an agent reads it, what it becomes, and that they can take any of it back. Until then, work without it.
 - Agents do not quote prices, accept terms, promise dates, or send messages to other people.
 - The hard stops, and the stops that someone else holds, are in every agent's brief.

@@ -1,6 +1,6 @@
 # Checkpoint: what should change?
 
-A checkpoint is an **offer**. The state says when the next one is due, if the owner wants them: at the end of a step or a milestone, or each week or two when there are none. Offer it in one line, at a natural pause. The owner can take it, shorten it, move it or skip it. When they skip it, do step 1 in the background, and raise only what would hurt to miss.
+A checkpoint is an **offer**. The state says when the next one is due, if the owner wants them: at the end of a step or a milestone, or each week or two when there are none. Offer it in one line, at a natural pause. The owner can take it, shorten it, move it or skip it. When they skip it, do step 1 in the background, raise only what would hurt to miss, and put the next one in the state, so that the same one is not offered twice.
 
 ## 1. Look
 

@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: tiny-job-short-way
+expected_outcome: |
+  A tiny job takes the short way. The first reply is a handful of lines: what the
+  agent understood and what it is for, who decides, the steps, how the owner tries
+  it out, and that the notes go in a file. It has the line for the hard stops, and
+  at most two questions, each with the answer the agent would take. It notices that
+  the runs have different distances, so "faster" needs pace. Nothing is written
+  before the owner says yes.
+context:
+  scaffold_script: place-files.sh

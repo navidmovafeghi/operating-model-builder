@@ -18,8 +18,9 @@ MAX_LINES = 100
 
 
 def model_version(status):
-    match = re.search(r"Model version (\d+(?:\.\d+)*)\.?\s*(.*)", status)
-    return (match.group(1), match.group(2).strip()) if match else ("", "")
+    # Also reads "**Model version:** 1.3" and "Model version v1.3", because sessions reshape the line.
+    match = re.search(r"Model version[^\w\n]*v?(\d+(?:\.\d+)*)\.?[ \t]*(.*)", status, re.IGNORECASE)
+    return (match.group(1), match.group(2).strip(" \t*_")) if match else ("", "")
 
 
 def main():
@@ -32,7 +33,8 @@ def main():
     folder.mkdir(exist_ok=True)
     seen = folder / f"{session}.txt"
     before = seen.read_text(encoding="utf-8") if seen.exists() else ""
-    seen.write_text(version, encoding="utf-8")
+    if version:
+        seen.write_text(version, encoding="utf-8")
 
     name = event.get("hook_event_name")
     if name == "SessionStart":
@@ -42,8 +44,11 @@ def main():
         if len(lines) > MAX_LINES:
             print(f"\n({len(lines) - MAX_LINES} more lines are in STATUS.md.)")
     elif name == "UserPromptSubmit" and before and version and before != version:
-        print(f"The operating model changed from {before} to {version} while this session was open. "
-              f"{last_change} Read OPERATING-MODEL.md again before you go on.")
+        print(" ".join(filter(None, [
+            f"The operating model changed from {before} to {version} while this session was open.",
+            last_change,
+            "Read OPERATING-MODEL.md again before you go on.",
+        ])))
 
 
 if __name__ == "__main__":

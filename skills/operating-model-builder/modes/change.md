@@ -26,11 +26,11 @@ One signal, one change, one reason. A decision about the **product** (what is bu
 2. Show the old text, the new text and the reason, in a few lines. Prefer replacing or removing to adding.
 3. Wait for the answer. On a no, add a line "refused", with the owner's reason. Without an answer, add a line "proposed", and bring it up at the next checkpoint.
 
-When nobody can know whether it will work, propose it as a **try**: what, until when, and how you will both tell. Its line under "Changes" says "try" with the end date. When it ends, keep it, adjust it or drop it.
+When nobody can know whether it will work, propose it as a **try**: what, until when, and how you will both tell. Its line under "Changes" says "try" with the end date, and the state names it too, so that the first session from that day on asks the owner: keep it, adjust it or drop it?
 
 ## Making the change
 
-1. Change that one thing, and remove the old text.
+1. Change that one thing, and remove the old text. When the same rule also stands in the pointer or in `STATUS.md`, change it there too.
 2. Raise the version in the model, and in `STATUS.md` when there is one: the first number when the flow or the roles change (2.0), the second for anything else that changes what a session does (1.1). Corrections before the work starts keep 1.0. A wording change that leaves every session acting as before keeps the number, and needs no yes.
 3. Add one line under "Changes": the version, the date, what changed, why, and how you will see whether it helped.
 4. When other sessions are open, leave a line for them in the state.

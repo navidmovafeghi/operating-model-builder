@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: just-start-writes-lean-model
+expected_outcome: |
+  The owner says "just start", so the agent goes on without an answer about the
+  foundation. It writes OPERATING-MODEL.md in the folder: under 150 lines and
+  2,000 words, with no placeholder left, and with its reading of the open points
+  marked "(my guess)". It adds the pointer to an instructions file. Its last
+  message names the one guess that would cost most if it is wrong, says where the
+  file is, and sends nothing to the client.
+context:
+  scaffold_script: place-files.sh

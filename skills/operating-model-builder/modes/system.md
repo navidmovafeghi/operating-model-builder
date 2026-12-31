@@ -39,6 +39,4 @@ Then fill "The system" in the model: each piece, what it makes possible, and how
 
 ## 5. Start the work
 
-Suggest a **first piece** that is small and shows whether you understood the owner: something they can see or try. Build the rest on it after they have looked. In a job where that takes long, a drawing, an example or a written "a day with it" does the same.
-
-End with a message that says: what you suggest to do first, that the owner can change course at any time by saying so, and that "wrap up" or any goodbye saves the state.
+As in "Start the work" at the end of [model.md](model.md): a first piece that the owner can see or try, and a closing message.

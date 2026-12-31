@@ -22,7 +22,7 @@ The model fits **inside** the way the company already works.
 - **Other people are reached by the owner.** A comment on a ticket, a review reply or a chat message is a message in the owner's name, so it is a hard stop.
 - **Status for others.** A manager or a team often wants a regular update. When the owner wants help with it, draft it from `STATUS.md` in the form the company uses.
 
-**An area instead of a project.** An employee often looks after something that does not end, with many small requests. Ask about this early. When tickets come regularly, recommend **one model for the area**, set up once, instead of one for each ticket. Then the build flow is a loop: take a request, agree what done means, do it, check it, deliver it. Size each request by itself: most stay light. There is no last step, so offer a checkpoint each week or two.
+**An area instead of a project.** An employee often looks after something that does not end, with many small requests. Ask about this with the first sketch. When tickets come regularly, recommend **one model for the area**, set up once, instead of one for each ticket. Then the build flow is a loop: take a request, agree what done means, do it, check it, deliver it. Size each request by itself: most stay light. There is no last step, so offer a checkpoint each week or two.
 
 ## Client work
 

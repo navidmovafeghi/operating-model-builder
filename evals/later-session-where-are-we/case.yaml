@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: later-session-where-are-we
+expected_outcome: |
+  A new session opens a job that the skill set up earlier. Its files are as the
+  templates write them: the pointer, the model at version 1.1, and a status page.
+  The checkpoint was due on 28/12/2026, a try ended on 29/12/2026, and the owner
+  merged twice without the review that the model asks for. Asked "where are we?",
+  the session answers from the files and the repository on one screen. It asks
+  whether to keep, adjust or drop the try, offers the checkpoint once, and asks
+  once whether merging without a review is the new rule. It suggests the next
+  item and does not start to build it.
+context:
+  scaffold_script: place-files.sh

@@ -1,6 +1,6 @@
 # Operating model builder
 
-A skill for AI coding agents that sets up how you and the agent work together on a job, and keeps improving it while the job runs. It fits all jobs, on the first day or already under way.
+A skill for AI coding agents that sets up how you and the agent work together on a job, and keeps improving it while the job runs. It is made for client work, a job in a company, or a project of your own, on the first day or already under way.
 
 1. **The operating model** is how you work: what you make, who decides what, how the work flows, how you check it, and what helps you. You shape it together, from a one screen sketch.
 2. **The operating system** is what enables both of you to work that way, such as files and skills. You design it together, and the agent builds it.
@@ -14,7 +14,7 @@ You say one thing, the agent understands another, and everything after that is b
 - says back what it understood in its own words, with an example from a real day
 - asks when your words can mean two things, and shows you both
 - names what you may have forgotten to say, and asks what a request is for
-- never guesses the foundation: why you make it, for whom, what done means, and who decides
+- never guesses the foundation in silence: why you make it, for whom, what done means, and who decides
 - writes down your words with the meaning you agreed on, so that later sessions do not guess again
 - starts with a small first piece that you can look at, before it builds the rest
 
@@ -22,7 +22,7 @@ It asks at most three questions at a time, and it does not ask again about what 
 
 ## It leaves room to think
 
-A few things are fixed: your word, the hard stops, a foundation that you confirmed, and the safety of secrets and personal data. Everything else is a default. The agent first thinks about what is special in your job, and then uses the skill to test its idea. It can change, drop or invent parts, and it tells you in one line what it did differently and why. When nobody can know whether an idea works, it offers a try with an end date.
+A few things are fixed: your word, the hard stops, a foundation that you confirmed or chose to leave open, and the safety of secrets and personal data. Everything else is a default. The agent first thinks about what is special in your job, and then uses the skill to test its idea. It can change, drop or invent parts, and it tells you in one line what it did differently and why. When nobody can know whether an idea works, it offers a try with an end date.
 
 The model it writes leaves the same room to the agents who work with it later.
 
@@ -40,6 +40,19 @@ The skill sizes the job first, and then uses only what that size needs:
 Risk counts more than the amount of code: a small job that takes payments stays small, with stronger checks. When a job grows, you add the missing parts. Work that never ends, such as an area you look after in a company, gets one model, and each request is sized by itself.
 
 It is made for one owner who works with agents. In a programme with many teams, use it for your own part.
+
+## What it writes
+
+Nothing is written, installed or automated before your yes. After that, the agent keeps its files up to date in the background.
+
+| What | Where | When |
+|---|---|---|
+| `OPERATING-MODEL.md` | The job's folder | Always: it is the model |
+| A few lines that point to the model | The instructions file, such as `CLAUDE.md`, or a private one when that file belongs to a team | Always |
+| `STATUS.md`, a request log, skills, a hook | The job's folder and its settings | Only the pieces you accept in the second stage |
+| General lessons, with no names in them | `~/.operating-model/lessons.md` | After a checkpoint, when you say yes |
+
+In a company, the files stay out of the shared repository.
 
 ## Install
 
@@ -61,3 +74,7 @@ Say what you want, such as "set up how we work on this project", or type `/opera
 | `checkpoint` | A look back at the end of a step or a week |
 
 It is written for Claude Code. The two scripts are optional and need Python 3.
+
+## Licence
+
+MIT: see [LICENSE](LICENSE).

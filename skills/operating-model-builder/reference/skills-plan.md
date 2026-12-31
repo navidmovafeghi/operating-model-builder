@@ -24,7 +24,7 @@ Run this from the skill's folder:
 python scripts/list_skills.py --project <job folder>
 ```
 
-It lists the personal, project and plugin skills, and names possible backbones and look alikes. It also shows the skills that **only the owner can start**, which are missing from your own list (`--owner` shows just those). Your own list adds the skills built into the agent tool. Without Python, read the frontmatter of each `SKILL.md` in those folders: `disable-model-invocation: true` means that only the owner can start it.
+It lists the personal, project and plugin skills, and names possible backbones and look alikes. It also shows the skills that **only the owner can start**, which are missing from your own list (`--owner` shows just those). Your own list adds the skills built into the agent tool. When the code is in another folder than the job folder, add `--dir <code folder>/.claude/skills`, so that the team's own skills are listed too. Without Python, read the frontmatter of each `SKILL.md` in those folders: `disable-model-invocation: true` means that only the owner can start it.
 
 The "Skills" part of `~/.operating-model/lessons.md`, if it exists, says which skill worked for which need.
 
@@ -75,7 +75,7 @@ Mark the needs that the backbone's main flow already fills, also through the ski
 3. a skill the agent can start itself, above all for needs that come without warning, such as debugging
 4. the skill with the narrowest purpose that still covers the need
 
-Read each skill in full before it enters the set. When nothing fits well, take the fallback, or offer to write a small skill for this job when the same procedure will come back often. What the model already does, such as a handoff, stays with the model.
+Read each skill before it enters the set: of an installed one the main file and what it sends you to for this job, of an online one everything (step 6). When nothing fits well, take the fallback, or offer to write a small skill for this job when the same procedure will come back often. What the model already does, such as a handoff, stays with the model.
 
 Then look at the set as a whole:
 
@@ -116,7 +116,7 @@ Done when each need has a skill or a fallback, and no clash is open.
 
 The owner outranks both. When they skip a step that only they can start, use its fallback.
 
-The model rules the **way of working**: roles, files, status, checks. The backbone rules the **product work** inside a step, such as how to write a spec, or when a product decision may change. A backbone that holds product changes until its cycle ends does not delay a model change.
+The model rules the **way of working**: roles, files, status, checks. The backbone rules the **product work** inside a step, such as how to write a spec, how many questions its interview asks, or when a product decision may change. A backbone that holds product changes until its cycle ends does not delay a model change.
 
 Name the backbone's own files (specs, tickets, decision records) in the model, and keep no second copy. When it keeps decision records, those hold the product decisions, and "Decisions" in the model holds only those about the job, such as scope, money and dates.
 

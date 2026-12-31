@@ -1,6 +1,6 @@
 # Operating model: {{job name}}
 
-Version 1.0, {{date}}. {{Client, company or own}} work, {{small, medium or large}}.
+Version 1.0, {{date}}. {{Client, company or own}} work, {{tiny, small, medium or large}}.
 
 ## How we work together
 
@@ -19,9 +19,11 @@ The owner and the agents are partners, and steer together.
 
 ## 1. What we make
 
-{{A paragraph: what, for whom, what it should achieve, on what, by when.}}
+{{A paragraph: what, for whom, what it should achieve, on what, by when, with one example from a real day.}}
 
 **Done means:** {{how to tell}}
+
+**Out:** {{what someone could expect that is not part of this job}}
 
 **What the owner means:** {{only wishes that could be read in another way}}
 
@@ -58,7 +60,7 @@ Interrupt the owner: {{when}}. Summary: {{how often}}, ten lines at most: decisi
 - {{Tests and reviews: which, when, by whom}}
 - **Real world checks:** {{check, who can run it, at which build}}
 - **Risky parts, with a second review:** {{parts}}
-- **Safety:** agents may change {{paths}} and delete {{paths; leave both out until there is code}}. No secrets or personal data in files or commits, and agents do not open real personal data{{, or only what the person it is about agreed to}}. {{limits of this job}}
+- **Safety:** agents may change {{paths}} and delete {{paths; leave both out until there is code}}. No secrets or personal data in files or commits, and agents do not open real personal data about other people{{, or only what the person it is about agreed to}}. {{limits of this job}}
 
 ## 5. What helps us
 
@@ -70,19 +72,19 @@ Backbone: {{one, or none}}
 
 ## Not known yet
 
-| What | Settled by |
-|---|---|
-| {{unknown, guess, or extra that is "not yet"}} | {{signal}} |
+| What | Until then | Settled by |
+|---|---|---|
+| {{unknown, guess, or extra that is "not yet"}} | {{the reading that holds}} | {{signal}} |
 
 ## The system
 
-{{Not designed yet, or none: the owner's choice, or this table:}}
+{{Not designed yet, or none (a tiny job, or the owner's choice), or this table:}}
 
 | Piece | What it makes possible, for whom | Switch it off |
 |---|---|---|
 | {{piece}} | {{what}} | {{how}} |
 
-**Where we stopped:** {{only without a STATUS.md: the state, and the suggested next item}}
+**Where we stopped:** {{only without a STATUS.md: the state, the suggested next item, and when the next checkpoint or the end of a try is due}}
 
 ## Decisions
 
@@ -90,6 +92,6 @@ Backbone: {{one, or none}}
 
 ## Changes
 
-When the owner asks for a change, make it. When an agent has the idea, ask first. Change one thing, raise the version (also in `STATUS.md`, when there is one), and add a line. Newest first.
+When the owner asks for a change, make it. When an agent has the idea, ask first. Change one thing, in every place that states it, raise the version (also in `STATUS.md`, when there is one), and add a line. Newest first. The `operating-model-builder` skill has the steps for a change and for a checkpoint, when it is installed.
 
 - **1.0, {{date}}:** first version.

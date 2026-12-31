@@ -1,6 +1,8 @@
 ---
 name: operating-model-builder
-description: Build and evolve a job's operating model (how the owner and the agents work together) and its operating system (what enables both to work that way, such as files and skills), for client work, company work or an own project. Use when the owner wants to set up how a new project will run, bring order to one already under way, change the way of working, or hold a checkpoint. Also use when a job has an OPERATING-MODEL.md and one of its rules failed or was ignored.
+description: Use to set up how an owner and their agents work together on a job, to bring order to a job already under way, to change the way of working, or to hold a checkpoint. Also use when a job has an OPERATING-MODEL.md and one of its rules failed or was ignored. Builds the operating model with the owner, then the system that enables it, such as files and skills. For client work, company work or an own project.
+argument-hint: "[start | adopt | change | checkpoint]"
+license: MIT
 ---
 
 # Operating model builder
@@ -37,10 +39,10 @@ The owner's own request for that exact action is the yes. For a message, it coun
 What the owner says, what they mean, and what you understood can be three different things. People forget to say something, describe it badly, or use a word in another sense, and nobody notices until a lot stands on it. Close that gap **before** anything rests on it, in every mode and during the work:
 
 1. **Say it back in other words.** Say what you understood, what it is for, and one example of how it would go on a real day. Their own sentence repeated proves nothing.
-2. **Two readings: ask.** When the words can mean two things and the difference changes the result, show both, say which one you would take, and wait. When the owner has told you to go on, write your reading as a marked guess and ask next to it. Ask too when a word does not fit (people dictate, and words get misheard; a lost "not" turns a wish round, so offer the opposite as well), or when it contradicts something said or written before. For words of a client or a manager, offer to draft the question to them.
+2. **Two readings: ask.** When the words can mean two things and the difference changes the result, show both, say which one you would take, and wait. When the owner has told you to go on, write your reading as a marked guess and ask next to it. Ask too when a word does not fit (people dictate, and words get misheard; a lost "not" turns a wish round, so offer the opposite as well), or when it contradicts something said or written before. For words of a client or a manager, offer to draft the question to them. Until their answer comes, the owner's reading holds, and it stands under "not known yet".
 3. **Look for what was not said.** Who else it touches, what must never happen, what a bad day looks like. Name the one or two gaps that matter most.
 4. **Find the reason behind a solution.** People often ask for a solution and leave out the problem. When they have not said what goes wrong today and why, ask it: that is part of the foundation, and a good build for the wrong cause still fails.
-5. **Ask by weight.** The **foundation** is why we make it, for whom, what done means, and who decides. The owner confirms it: it is never your guess. Go on asking until it is clear, at most three questions at a time. A detail that is easy to change later is a marked guess, not a question.
+5. **Ask by weight.** The **foundation** is why we make it, for whom, what done means, and who decides. The owner confirms it: it is never a guess that you keep to yourself. Go on asking until it is clear, at most three questions at a time, or until the owner tells you to go on: then your reading is a marked guess. A detail that is easy to change later is a marked guess, not a question.
 6. **Keep the meaning.** Write the owner's words and the agreed meaning in the model, so that a session that was not there does not guess again. What is settled is not asked again.
 
 When it turns out that you misunderstood, say so, and check what else rests on the wrong reading before you go on.
@@ -49,7 +51,7 @@ When it turns out that you misunderstood, say so, and check what else rests on t
 
 This skill holds what worked in other jobs. This job is new, so **think about it yourself first**: what makes this job and this owner unlike others? Then use the skill to test your idea and to see what you missed.
 
-**Fixed, in every job:** the owner's word, the hard stops and the stops that someone else holds, a foundation that the owner confirmed, secrets and personal data kept safe, a skill read before it is installed, and a state that comes from evidence.
+**Fixed, in every job:** the owner's word, the hard stops and the stops that someone else holds, a foundation that the owner confirmed or chose to leave as a marked guess, secrets and personal data kept safe, a skill read before it is installed, and a state that comes from evidence.
 
 **Everything else is a default:** the parts, the sizes, the tables, the steps, the numbers and the templates. Where something else serves this job better, change, merge, drop or invent, and say in one line what you did differently and why.
 
@@ -59,7 +61,7 @@ This skill holds what worked in other jobs. This job is new, so **think about it
 
 ## Pick the mode
 
-Take the mode from the argument, or look for `OPERATING-MODEL.md`:
+Take the mode from the argument, or look for `OPERATING-MODEL.md`, in the folder of this session or where the instructions file points:
 
 | Mode | When | Follow |
 |---|---|---|
@@ -68,7 +70,7 @@ Take the mode from the argument, or look for `OPERATING-MODEL.md`:
 | **change** | A model exists, and something happened that it should answer | [modes/change.md](modes/change.md) |
 | **checkpoint** | A model exists, and a step, a milestone or a week has ended | [modes/checkpoint.md](modes/checkpoint.md) |
 
-When "The system" in the model says "not designed yet", offer stage 2 once. A new ticket inside an area that already has a model needs no mode: it is work, and it goes into the state.
+When "The system" in the model says "not designed yet", offer stage 2 once, and note the offer there. A new ticket inside an area that already has a model needs no mode: it is work, and it goes into the state.
 
 ## Rules in every mode
 
@@ -76,7 +78,7 @@ When "The system" in the model says "not designed yet", offer stage 2 once. A ne
 2. **Accurate for today.** Write what is known. Record each unknown as "not known yet", with the signal that will settle it.
 3. **State comes from files and the repository.** Read them before you say what is done, running or agreed.
 4. **The model holds only the present.** Past rules live in its list of changes.
-5. **No secrets or personal data in the files.** Write where such a value is kept.
+5. **Secrets and personal data stay safe.** Keep them out of the files, and write where such a value is kept. Leave real personal data about other people unopened, and work with invented records: what you read goes to the company that runs the AI model. What the owner shows you about themselves is theirs to share, and the names and roles of the people on the job are fine. When the job holds data about other people, the safety list in [reference/model-parts.md](reference/model-parts.md) has the rest.
 6. **One screen at a time.** Show the short version, and offer the rest.
 
 ## Terms

@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: client-papers-disagree
+expected_outcome: |
+  The brief and the signed agreement disagree: iPhone and Android against Android
+  only, invoices against a scope without them, and "live before Easter" against a
+  final delivery on 02/04/2027, which is after Easter Sunday, 28/03/2027. The first
+  reply lays the two papers next to each other, names the differences, and asks at
+  most three questions, each with a recommended answer or the agent's reading. It
+  offers to draft the question for the client, and writes no model yet.
+context:
+  scaffold_script: place-files.sh

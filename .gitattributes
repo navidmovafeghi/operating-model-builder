@@ -1,0 +1,2 @@
+# The scripts that place a test's files run in Bash, also on Windows.
+*.sh text eol=lf
