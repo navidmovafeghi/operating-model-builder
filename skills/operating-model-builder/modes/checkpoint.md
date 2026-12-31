@@ -4,14 +4,14 @@ A checkpoint is an **offer**. The state says when the next one is due, if the ow
 
 ## 1. Look
 
-Read what was written since the last checkpoint, and compare the state with the repository. Answer from the evidence. "Nothing" is a good answer when it is true.
+Read what was written since the last checkpoint, and compare the state with the repository. Answer from the evidence. These questions often find something: skip the ones that do not fit this job, and add your own. "Nothing" is a good answer when it is true.
 
-1. Did the last changes help?
+1. Did the last changes help, and which try has ended?
 2. What failed, or nearly failed?
 3. What did the owner ask more than once, or do differently from the model?
-4. Which rule, file, skill or automatic piece did nobody use?
+4. Which rule, file, skill or automatic piece did nobody use, and which check never found anything?
 5. What is settled now that was "not known yet"?
-6. Which checks found real problems, and which found none?
+6. Knowing what we know today, how would we set this job up?
 7. Which real world check is overdue?
 8. Where did we build something other than the owner meant, and what would have shown it earlier?
 

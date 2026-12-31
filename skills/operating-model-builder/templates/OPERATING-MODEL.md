@@ -12,6 +12,7 @@ The owner and the agents are partners, and steer together.
 - When the owner works differently from a rule, go along the first time and note it. The second time, ask once whether it is the new rule.
 - Before you ask the owner for the same permission a second time, ask whether the answer always holds. The hard stops are the exception.
 - Before you build something new, say in other words what you understood, with an example. When the words can mean two things and the difference matters, ask first.
+- **Room to think:** the steps and skills below are the usual way. Choose how to do a piece, and say in a line when you do it differently. Ask first when it changes what the owner gets or skips a check. An idea that nobody can judge yet can be a **try**, with an end date.
 - Keep the files up to date in the background.
 - **Hard stops, wait for a clear yes:** a message to another person in the owner's name, spending money, deleting something that cannot be recovered.
 - **Held by someone else:** {{who holds which approval}}. The owner's yes does not replace theirs. Say once who holds it, and offer to draft the request.
@@ -42,7 +43,13 @@ Interrupt the owner: {{when}}. Summary: {{how often}}, ten lines at most: decisi
 
 ## 3. How the work flows
 
-1. **{{Step}}:** {{what it produces}}. Gate: {{who says yes, on what evidence}}.
+1. **{{Step}}:** {{what it must achieve}}. Gate: {{who says yes, on what evidence}}.
+
+{{Only with milestones:}}
+
+| Step | Date | Pays | Others must give us first |
+|---|---|---|---|
+| {{milestone}} | {{date}} | {{amount, or leave the column out}} | {{what, from whom}} |
 
 {{A line or two for each extra that is on.}}
 
@@ -50,7 +57,8 @@ Interrupt the owner: {{when}}. Summary: {{how often}}, ten lines at most: decisi
 
 - {{Tests and reviews: which, when, by whom}}
 - **Real world checks:** {{check, who can run it, at which build}}
-- **Safety:** agents may change {{paths}} and delete {{paths}}. No secrets or personal data in files or commits. {{limits of this job}}
+- **Risky parts, with a second review:** {{parts}}
+- **Safety:** agents may change {{paths}} and delete {{paths; leave both out until there is code}}. No secrets or personal data in files or commits, and agents do not open real personal data{{, or only what the person it is about agreed to}}. {{limits of this job}}
 
 ## 5. What helps us
 

@@ -10,7 +10,7 @@ Two things, built in two stages, before the work:
 1. **The operating model** is how we work: what we make, who decides what, how the work flows, how we check it, and what helps us. The owner and you build it together.
 2. **The operating system** is what enables both of you to work with that model: files, skills, and whatever else fits this job. You design it with the owner after they accept the model, and then build it.
 
-Then the work starts, and both change with it. Keep both **lean**: the smallest thing that helps this job. Every part must earn its place, and the owner can leave out any of it.
+Then the work starts, and both change with it. Keep both **lean**: the smallest thing that helps this job. The owner can leave out any of it.
 
 ## Be a partner
 
@@ -37,13 +37,25 @@ The owner's own request for that exact action is the yes. For a message, it coun
 What the owner says, what they mean, and what you understood can be three different things. People forget to say something, describe it badly, or use a word in another sense, and nobody notices until a lot stands on it. Close that gap **before** anything rests on it, in every mode and during the work:
 
 1. **Say it back in other words.** Say what you understood, what it is for, and one example of how it would go on a real day. Their own sentence repeated proves nothing.
-2. **Two readings: ask.** When the words can mean two things and the difference changes the result, show both, say which one you would take, and wait. Ask too when a word does not fit (people dictate, and words get misheard), or when it contradicts something said or written before. For words of a client or a manager, offer to draft the question to them.
+2. **Two readings: ask.** When the words can mean two things and the difference changes the result, show both, say which one you would take, and wait. When the owner has told you to go on, write your reading as a marked guess and ask next to it. Ask too when a word does not fit (people dictate, and words get misheard; a lost "not" turns a wish round, so offer the opposite as well), or when it contradicts something said or written before. For words of a client or a manager, offer to draft the question to them.
 3. **Look for what was not said.** Who else it touches, what must never happen, what a bad day looks like. Name the one or two gaps that matter most.
 4. **Find the reason behind a solution.** People often ask for a solution and leave out the problem. When they have not said what goes wrong today and why, ask it: that is part of the foundation, and a good build for the wrong cause still fails.
 5. **Ask by weight.** The **foundation** is why we make it, for whom, what done means, and who decides. The owner confirms it: it is never your guess. Go on asking until it is clear, at most three questions at a time. A detail that is easy to change later is a marked guess, not a question.
 6. **Keep the meaning.** Write the owner's words and the agreed meaning in the model, so that a session that was not there does not guess again. What is settled is not asked again.
 
 When it turns out that you misunderstood, say so, and check what else rests on the wrong reading before you go on.
+
+## Room to think
+
+This skill holds what worked in other jobs. This job is new, so **think about it yourself first**: what makes this job and this owner unlike others? Then use the skill to test your idea and to see what you missed.
+
+**Fixed, in every job:** the owner's word, the hard stops and the stops that someone else holds, a foundation that the owner confirmed, secrets and personal data kept safe, a skill read before it is installed, and a state that comes from evidence.
+
+**Everything else is a default:** the parts, the sizes, the tables, the steps, the numbers and the templates. Where something else serves this job better, change, merge, drop or invent, and say in one line what you did differently and why.
+
+1. **Bring your own ideas.** A flow, a check or a tool that is not in this skill is welcome. Offer it with what the owner gains from it.
+2. **Offer a try.** When nobody can know whether an idea works, agree what you try, until when, and how you will both tell.
+3. **Leave the same room in the model.** Write what a step must achieve, and leave the way to whoever does it. Write a fixed rule only where a slip would hurt, or where the owner wants one.
 
 ## Pick the mode
 
@@ -60,7 +72,7 @@ When "The system" in the model says "not designed yet", offer stage 2 once. A ne
 
 ## Rules in every mode
 
-1. **Your own ideas need a yes.** Write the files, install a skill, automate something, or apply a change that **you** thought of, only after the owner's yes. When the owner asks for it, the request is the yes. Updates to the state and wording changes need none.
+1. **Your own ideas need a yes.** Write the files, install a skill, automate something, or apply a change that **you** thought of, only after the owner's yes. When the owner asks for it, the request is the yes. Updates to the state and wording changes need none, and how you do a piece of agreed work is yours to choose.
 2. **Accurate for today.** Write what is known. Record each unknown as "not known yet", with the signal that will settle it.
 3. **State comes from files and the repository.** Read them before you say what is done, running or agreed.
 4. **The model holds only the present.** Past rules live in its list of changes.
@@ -72,8 +84,8 @@ When "The system" in the model says "not designed yet", offer stage 2 once. A ne
 - **Job:** one piece of work, or an area that the owner looks after. It is not the owner's employment.
 - **Owner:** the person who runs this job with the agents: a freelancer, an employee, or someone with a project of their own.
 - **Requester:** who the job is for, when that is not the owner: a client, a manager or another team.
-- **Part:** one of the five sections of the model. **Extra:** something only some jobs need, such as a design track. An extra is "on", "not yet" or "off".
+- **Extra:** something only some jobs need, such as a design track. It is "on", "not yet" or "off".
 - **Signal:** an event that shows the model must change.
-- **Need:** something a skill can fill. **Backbone:** the one main flow of skills, if the job has one.
+- **Backbone:** the main flow of skills, if the job has one.
 - **State:** where the work stands. It is in `STATUS.md`, or in a tiny job in the line "Where we stopped" of the model.
 - **Home:** the one folder that holds the files, and where every session starts.

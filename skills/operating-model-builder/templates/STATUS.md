@@ -9,6 +9,8 @@ Updated {{date and time}} by {{session}}.
 
 ## Work
 
+{{With several sessions at once: one block for each session in place of this table, see reference/several-sessions.md in the skill.}}
+
 States: not started, running (a session is at work now), paused, blocked, failed, done.
 
 | What | State | Evidence | Updated |

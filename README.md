@@ -1,6 +1,6 @@
 # Operating model builder
 
-A skill for AI coding agents that sets up how you and the agent work together on a job, before the work starts. It fits client work, a job in a company, or a project of your own.
+A skill for AI coding agents that sets up how you and the agent work together on a job, and keeps improving it while the job runs. It fits all jobs, on the first day or already under way.
 
 1. **The operating model** is how you work: what you make, who decides what, how the work flows, how you check it, and what helps you. You shape it together, from a one screen sketch.
 2. **The operating system** is what enables both of you to work that way, such as files and skills. You design it together, and the agent builds it.
@@ -20,6 +20,12 @@ You say one thing, the agent understands another, and everything after that is b
 
 It asks at most three questions at a time, and it does not ask again about what is settled. Small details stay guesses, marked as guesses.
 
+## It leaves room to think
+
+A few things are fixed: your word, the hard stops, a foundation that you confirmed, and the safety of secrets and personal data. Everything else is a default. The agent first thinks about what is special in your job, and then uses the skill to test its idea. It can change, drop or invent parts, and it tells you in one line what it did differently and why. When nobody can know whether an idea works, it offers a try with an end date.
+
+The model it writes leaves the same room to the agents who work with it later.
+
 ## Any size of job
 
 The skill sizes the job first, and then uses only what that size needs:
@@ -28,7 +34,7 @@ The skill sizes the job first, and then uses only what that size needs:
 |---|---|---|
 | Tiny | An evening, or a demo | A few lines, one yes, and start |
 | Small | Up to about a week | A short model, a few skills, one review |
-| Medium | Several weeks, or a signed agreement | A yes at each step, and a reviewer that did not build |
+| Medium | Several weeks, or a signed agreement | A yes where a wrong step is expensive, and a reviewer that did not build |
 | Large | Several tracks at once, or a failure that does serious harm | Stricter checks, and a rule for changing the agreement |
 
 Risk counts more than the amount of code: a small job that takes payments stays small, with stronger checks. When a job grows, you add the missing parts. Work that never ends, such as an area you look after in a company, gets one model, and each request is sized by itself.

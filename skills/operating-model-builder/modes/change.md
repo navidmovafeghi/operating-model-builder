@@ -4,7 +4,7 @@ One signal, one change, one reason. A decision about the **product** (what is bu
 
 **Who brings it?**
 
-- **The owner says how they want it:** that is the yes. When it can be read in two ways, ask which one. Name a risk once if you see one, make the change, and say in one line what now holds.
+- **The owner says how they want it:** that is the yes. Make the change, and say in one line what now holds.
 - **You noticed something:** propose it at a natural pause, not in the middle of the owner's thought.
 
 | Signal | Typical change |
@@ -12,12 +12,13 @@ One signal, one change, one reason. A decision about the **product** (what is bu
 | A new fact from outside | Something "not known yet" is settled, or an extra goes on |
 | A failure, or a near miss | A clearer rule, or a check that catches it |
 | The owner asked the same thing twice | The summary or the status answers it before they ask |
-| The owner works differently from a rule | First time: go along and note it. Second time: ask once whether it is the new rule |
+| The owner works differently from a rule, for the second time | Ask once whether it is the new rule |
 | "This is too much" | Something goes away |
 | "That is not what I meant" | The agreed meaning is corrected in the model, and so is everything that rests on it |
 | A better skill, or a new need | A swap, found with [reference/skills-plan.md](../reference/skills-plan.md) for that need only |
 | A rule holds, but gets forgotten | The system changes: something that makes the rule easier to keep |
 | Nobody uses a part | It goes |
+| Nothing failed, but you see a better way | A try |
 
 ## Your own proposal
 
@@ -25,11 +26,11 @@ One signal, one change, one reason. A decision about the **product** (what is bu
 2. Show the old text, the new text and the reason, in a few lines. Prefer replacing or removing to adding.
 3. Wait for the answer. On a no, add a line "refused", with the owner's reason. Without an answer, add a line "proposed", and bring it up at the next checkpoint.
 
+When nobody can know whether it will work, propose it as a **try**: what, until when, and how you will both tell. Its line under "Changes" says "try" with the end date. When it ends, keep it, adjust it or drop it.
+
 ## Making the change
 
 1. Change that one thing, and remove the old text.
-2. Raise the version in the model, and in `STATUS.md` when there is one: the first number when the flow or the roles change (2.0), the second for anything else that changes what a session does (1.1). A wording change that leaves every session acting as before keeps the number, and needs no yes.
+2. Raise the version in the model, and in `STATUS.md` when there is one: the first number when the flow or the roles change (2.0), the second for anything else that changes what a session does (1.1). Corrections before the work starts keep 1.0. A wording change that leaves every session acting as before keeps the number, and needs no yes.
 3. Add one line under "Changes": the version, the date, what changed, why, and how you will see whether it helped.
 4. When other sessions are open, leave a line for them in the state.
-
-To undo a change, make a new one that restores the old text.

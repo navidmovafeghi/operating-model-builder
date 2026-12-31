@@ -1,6 +1,6 @@
 # Kinds of work
 
-Who the job is for shows the kind. A job can mix two: then take the stricter line of each.
+Who the job is for shows the kind, and the kind is a first guess at how the job runs. When a job mixes two or fits none, keep every promise to other people, and shape the rest to the job.
 
 | | Client work | Company work | Own work |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Who the job is for shows the kind. A job can mix two: then take the stricter lin
 
 ## Company work
 
-The model fits **inside** the way the company already works. It helps the owner with their part, and it leaves the team's process as it is.
+The model fits **inside** the way the company already works.
 
 - **Company rules come first.** Read the contributing guide, the team's instructions file, the review and release rules, and the security rules. Point to them in the source of truth. Where the company has a step (tickets, reviews, releases), use that step in the build flow and do not build a second one.
 - **The model belongs to the owner, not to the team.** Keep its files out of the shared repository, and leave the team's `CLAUDE.md` or `AGENTS.md` as it is. The pointer goes in a private instructions file. The team can adopt the model later, when the owner and the team want that.
@@ -28,6 +28,9 @@ The model fits **inside** the way the company already works. It helps the owner 
 
 - The agreement sets the scope. Compare each request with it, and tell the owner which ones are changes.
 - The owner speaks for the job. Prices, terms and dates come from the owner.
+- In a signed job, find these in the agreement, and name each one that is missing: what the client must provide and by when, what happens when the client causes a delay, who can approve on the client's side, which dates carry a penalty, and how a change is agreed.
+- Collect the questions that only the client can answer in one list, so that the owner sends one message and not nine.
+- Client data goes to no outside service that the agreement does not allow.
 
 ## Own work
 

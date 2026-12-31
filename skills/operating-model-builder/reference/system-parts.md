@@ -8,27 +8,27 @@ One folder holds the files, and every session starts there. Sessions started in 
 
 The code repository is the home, unless the files hold something that other people who can see it should not read, such as notes about a client or a colleague. A company's shared repository is never the home. Then take the first of these that fits:
 
-1. **A private parent folder, with the code repository inside it.** Use a folder for this job or area only, because an instructions file there also reaches every other repository below it. Suggest version control for it, with the code folder ignored.
+1. **A private parent folder, with the code repository inside it.** Use a folder for this job or area only, because an instructions file there also reaches every other repository below it. Suggest version control for it, with the code folder ignored, unless [several sessions](several-sessions.md) work there.
 2. **The code repository, with the files ignored.** In a shared repository use the private list, `.git/info/exclude`, because `.gitignore` belongs to the team. Put the pointer in the agent tool's private instructions file, such as `CLAUDE.local.md`. Ignored files have no history, so move finished items to an archive file.
 
 When a closed model is in the home, move its files to `archive/<job name>/` first.
 
 ## Files
 
-| File | When | Limit |
+| File | When | Keep it under about |
 |---|---|---|
-| `OPERATING-MODEL.md` | Written in stage 1. It also holds the decisions and the changes | 150 lines |
+| `OPERATING-MODEL.md` | Written in stage 1. It also holds the decisions and the changes | 150 lines, in a large job 200 |
 | `STATUS.md` | The work takes more than one session, and no board or ticket already shows the state | 80 lines |
 | `REQUEST-LOG.md` | Requests come from someone else, and no ticket system keeps them | 5 lines for each entry |
 | `DECISIONS.md`, `MODEL-CHANGES.md` | Only when the model passes its limit: move that section out, and leave a link | 8 lines for each entry |
 
-When a file is full, finished items leave it. The version history keeps them, or an archive file when there is none.
+Another file is fine when the job needs one: design it for whoever reads it. When a file is full, finished items leave it. The version history keeps them, or an archive file when there is none.
 
 **What goes where:**
 
 - **The instructions file** holds what every session needs on every turn, in 100 lines at most.
 - **Memory** holds facts about the owner and their preferences.
-- **Skills** hold procedures that more than one job uses.
+- **Skills** hold procedures that come back.
 - **Settings and hooks** hold what must happen every time, without judgement.
 - **An agent's brief** holds its task, its paths and its limits, and points to the safety list in the model.
 
@@ -44,7 +44,7 @@ When two places say the same thing, one keeps it and the other points to it.
 
 ## Automatic help
 
-Optional, and many jobs have none. The pointer in the instructions file already asks for the same things, with less certainty. Offer one of these when it clearly saves effort in **this** job, or when something in the model keeps being forgotten. These examples are for Claude Code:
+Optional, and many jobs have none: the pointer already asks for the same things, with less certainty. Offer one when it clearly saves effort in **this** job, or when something in the model keeps being forgotten. These examples are for Claude Code:
 
 | Example | What it makes possible | Worth offering when |
 |---|---|---|
